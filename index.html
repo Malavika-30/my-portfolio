@@ -1,850 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Malavika</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" 
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-   <script src="https://unpkg.com/scrollreveal"></script>
-</head>
-<body>
-    <!---------NAVIGATION-->
-    <nav class="navbar">
-       
-       <a href="#home" class="logo">
-        <img src="assets/images/MR logo.png" alt="MR Logo">
-        </a>
-
-       <ul class="nav-links" id="navLinks">
-
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a> </li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#contact">Contact</a></li>
-
-       </ul>
-        <div class="menu-toggle" id="menuToggle">
-        <i class="fas fa-bars"></i>
-    </div>
-
-    </nav>
- <!------------HEROSECTION---------------->
- <section class="hero" id="home">
-    <div class="cursor-glow"></div>
-
-    <!-- Background -->
-    <div class="hero-bg">
-        <span class="blur blur-1"></span>
-        <span class="blur blur-2"></span>
-        <span class="circle c1"></span>
-        <span class="circle c2"></span>
-   <div class="particles">
-
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-
-
-</div>
-
-<div class="hero-waves">
-
-    <span class="wave wave1"></span>
-    <span class="wave wave2"></span>
-    <span class="wave wave3"></span>
-
-</div>
-    </div>
-
-    <!-- Left -->
-    <div class="hero-content">
-
-        <span class="hero-tag">
-            👋 Hello, I'm
-        </span>
-
-        <h1 class="hero-title">
-            Malavika <span>R</span>
-        </h1>
-
-        <h2 class="hero-role">
-            AI & Machine Learning Engineer
-        </h2>
-
-        <p class="hero-description">
-            Passionate about Artificial Intelligence, Machine Learning, NLP and
-            Generative AI. I enjoy transforming innovative ideas into intelligent,
-            user-focused solutions through continuous learning and real-world projects.
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="assets/Malavika.R resume.pdf"
-               download
-               class="btn-primary">
-                <i class="fa-solid fa-download"></i>
-                Download Resume
-            </a>
-
-            <a href="projects.html"
-               class="btn-secondary">
-                View Projects
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
-
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Malavika R — AI and machine learning portfolio, projects and explainable nanoparticle toxicity research." name="description"/>
+    <meta content="Malavika R | AI &amp; Machine Learning" property="og:title"/>
+    <meta content="AI, machine learning and explainable research portfolio." property="og:description"/>
+    <title>Malavika R | AI &amp; Machine Learning</title>
+    <link href="assets/images/mr-monogram.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script defer="" src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav aria-label="Main navigation" class="nav wrap">
+        <a aria-label="Malavika home" class="brand" href="index.html"><img alt="" height="46" src="assets/images/mr-monogram.svg" width="46"/></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Open menu" class="menu">☰</button>
+        <div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a><a class="button primary navresume" download="" href="assets/Malavika.R%20resume.pdf">Resume ↓</a></div>
+      </nav>
+    </header>
+    <main class="wrap" id="main">
+      <section class="hero" id="home">
+        <div aria-hidden="true" class="hero-network"></div>
+        <div class="hero-copy">
+          <div class="availability"><span class="status-dot"></span>Open to internships &amp; job opportunities</div>
+          <span class="eyebrow">Hello, I'm</span>
+          <h1>Malavika <span>R</span></h1>
+          <h2>AI &amp; Machine Learning Engineer</h2>
+          <p>Building intelligent, explainable and data-driven solutions for real-world challenges. Interested in machine learning, NLP and generative AI.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View projects →</a><a class="button secondary" download="" href="assets/Malavika.R%20resume.pdf">Download resume ↓</a>
+            <div class="social"><a aria-label="GitHub" href="https://github.com/Malavika-30"><i class="fa-brands fa-github"></i></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/malavika-r-565261353/"><i class="fa-brands fa-linkedin-in"></i></a><a aria-label="Email" href="mailto:r.malavika2005@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i></a></div>
+          </div>
         </div>
-
-        <div class="hero-social">
-
-            <a href="https://github.com/Malavika-30" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/malavika-r-565261353/" target="_blank">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-
-            <a href="mailto:r.malavika2005@gmail.com">
-                <i class="fa-solid fa-envelope"></i>
-            </a>
-
+        <div class="portrait"><img alt="Malavika R" height="280" src="assets/images/profile.webp" width="240"/><span>AI · ML · Research</span></div>
+        <div class="counts"><a href="#experience"><i aria-hidden="true" class="fa-solid fa-briefcase"></i><strong>01</strong><span>Internship</span></a><a href="#projects"><i aria-hidden="true" class="fa-solid fa-code"></i><strong>02</strong><span>Projects</span></a><a href="#research"><i aria-hidden="true" class="fa-solid fa-file-lines"></i><strong>02</strong><span>Research papers</span></a></div>
+      </section>
+      <article class="featured card">
+        <a class="projectimage" href="nanotox.html"><img alt="NanoTox AI dashboard prediction interface" height="340" src="assets/images/nanotox.webp" width="600"/></a>
+        <div>
+          <span class="eyebrow">✦ Featured research project</span>
+          <h2>Nanoparticle Toxicity Prediction</h2>
+          <p>An explainable machine learning framework for predicting metal oxide nanoparticle toxicity using XGBoost and SHAP.</p>
+          <div class="tags"><span>R</span><span>XGBoost</span><span>SHAP</span><span>R Shiny</span></div>
         </div>
-
-    </div>
-
-    <!-- Right -->
-    <div class="hero-image">
-
-        <div class="image-card">
-        
-            <div class="image-glow"></div>
-            <div class="glass-shine"></div>
-
-            <img src="assets/images/bg removed.png"
-                 alt="Malavika">
-
+        <div class="featureend">
+          <div class="metrics">
+            <div><strong>97.99%</strong><small>Test accuracy</small></div>
+            <div><strong>100%</strong><small>Sensitivity</small></div>
+            <div><strong>97.74%</strong><small>Specificity</small></div>
+          </div>
+          <div class="actions"><a class="button primary" href="https://malavika-123.shinyapps.io/nanotox-ai-dashboard/" rel="noopener noreferrer" target="_blank">Live dashboard ↗</a><a class="button secondary" href="nanotox.html">View details →</a></div>
         </div>
-
-    </div>
-
-</section>
-
-<!----------------ABOUT------------>
-
-<section class="about" id="about">
-
-    <div class="about-container">
-
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-content">
-
-            <p>
-                Hello! I'm <strong>Malavika R</strong>, a Computer Science student with a strong passion for <strong>Artificial Intelligence and Machine Learning</strong>. I enjoy learning new technologies, solving real-world problems, and building projects that enhance my technical skills. I have experience with Python, Machine Learning, and web development, and I am always eager to explore emerging technologies. My goal is to become a skilled AI & ML Engineer by continuously learning, working on innovative projects, and applying my knowledge to create meaningful and impactful solutions.
-            </p>
-
+      </article>
+      <section id="about">
+        <div class="sectionhead">
+          <span class="eyebrow">01 / Profile</span>
+          <h2>About me</h2>
         </div>
-
-    </div>
-
-</section>
-<!--------------SKILLS-------------->
-<section class="skills" id="skills">
-<div class="floating-bg"></div>
-    <h2 class="skills-title">
-        MY <span>SKILLS</span>
-    </h2>
-
-    <h3 class="skills-subtitle">
-        Technical Skills
-    </h3>
-
-
-    <div class="skills-container">
-
-
-        <!-- Programming -->
-
-        <div class="skill-box">
-
-            <i class="fa-solid fa-code skill-main-icon"></i>
-
-            <h4>Programming</h4>
-
-
-            <div class="skill-icons">
-
-                <i class="fa-brands fa-python"></i>
-
-                <i class="fa-brands fa-html5"></i>
-
-                <i class="fa-brands fa-css3-alt"></i>
-
-                <i class="fa-brands fa-js"></i>
-
-            </div>
-
-
-            <p>
-                Python • HTML • CSS • JavaScript
-            </p>
-
+        <div class="grid aboutgrid">
+          <article class="card tint">
+            <h3>Curious mind. Practical solutions.</h3>
+            <p>I'm an Integrated M.Sc. Computer Science (AI &amp; ML) student at Bharata Mata College. I enjoy developing machine learning models, exploring generative AI and turning research into accessible applications.</p>
+            <p>My recent work focuses on explainable AI for nanoparticle toxicity prediction.</p>
+          </article>
+          <article class="card">
+            <h3>Areas of interest</h3>
+            <div class="tags"><span>Explainable AI</span><span>Machine learning</span><span>Generative AI</span><span>NLP</span><span>Data science</span></div>
+          </article>
         </div>
-
-
-
-        <!-- AI ML -->
-
-        <div class="skill-box">
-
-
-            <i class="fa-solid fa-brain skill-main-icon"></i>
-
-
-            <h4>
-                AI & Machine Learning
-            </h4>
-
-
-            <div class="skill-icons">
-
-
-                <i class="fa-solid fa-robot"></i>
-
-                <i class="fa-solid fa-microchip"></i>
-
-                <i class="fa-solid fa-language"></i>
-
-                <i class="fa-solid fa-network-wired"></i>
-
-
-            </div>
-
-
-            <p>
-                ML • DL • NLP • LLM
-            </p>
-
-
+      </section>
+      <section id="skills">
+        <div class="sectionhead">
+          <span class="eyebrow">02 / Toolkit</span>
+          <h2>Technical skills</h2>
         </div>
-
-
-
-
-        <!-- Data Science -->
-
-
-        <div class="skill-box">
-
-
-            <i class="fa-solid fa-chart-line skill-main-icon"></i>
-
-
-            <h4>
-                Data Science
-            </h4>
-
-
-            <div class="skill-icons">
-
-
-                <i class="fa-solid fa-database"></i>
-
-                <i class="fa-solid fa-chart-simple"></i>
-
-                <i class="fa-solid fa-table"></i>
-
-
+        <div class="grid four">
+          <article class="card skill">
+            <h3>Programming</h3>
+            <div class="tech">
+              <div><i aria-hidden="true" class="devicon-python-plain colored"></i><span>Python</span></div>
+              <div><i aria-hidden="true" class="devicon-r-plain colored"></i><span>R</span></div>
+              <div><i aria-hidden="true" class="devicon-java-plain colored"></i><span>Java</span></div>
+              <div><i aria-hidden="true" class="devicon-html5-plain colored"></i><span>HTML</span></div>
+              <div><i aria-hidden="true" class="devicon-css3-plain colored"></i><span>CSS</span></div>
+              <div><i aria-hidden="true" class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
             </div>
-
-
-            <p>
-                NumPy • Pandas • Matplotlib
-            </p>
-
-
+          </article>
+          <article class="card skill">
+            <h3>AI &amp; ML</h3>
+            <div class="tech">
+              <div><i aria-hidden="true" class="devicon-scikitlearn-plain colored"></i><span>scikit-learn</span></div>
+              <div><i aria-hidden="true" class="devicon-tensorflow-plain colored"></i><span>TensorFlow</span></div>
+              <div><i aria-hidden="true" class="devicon-huggingface-plain colored"></i><span>Hugging Face</span></div>
+            </div>
+            <div class="tags"><span>Machine learning</span><span>Deep learning</span><span>NLP</span><span>LLMs</span><span>SHAP</span></div>
+          </article>
+          <article class="card skill">
+            <h3>Data science</h3>
+            <div class="tech">
+              <div><i aria-hidden="true" class="devicon-numpy-plain colored"></i><span>NumPy</span></div>
+              <div><i aria-hidden="true" class="devicon-pandas-plain colored"></i><span>Pandas</span></div>
+              <div><i aria-hidden="true" class="devicon-matplotlib-plain colored"></i><span>Matplotlib</span></div>
+              <div><i aria-hidden="true" class="devicon-mysql-plain colored"></i><span>SQL</span></div>
+            </div>
+          </article>
+          <article class="card skill">
+            <h3>Tools &amp; platforms</h3>
+            <div class="tech">
+              <div><i aria-hidden="true" class="devicon-github-plain colored"></i><span>GitHub</span></div>
+              <div><i aria-hidden="true" class="devicon-git-plain colored"></i><span>Git</span></div>
+              <div><i aria-hidden="true" class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+              <div><i aria-hidden="true" class="devicon-jupyter-plain colored"></i><span>Jupyter</span></div>
+              <div><i aria-hidden="true" class="devicon-googlecolab-plain colored"></i><span>Colab</span></div>
+            </div>
+          </article>
         </div>
-
-
-
-
-
-        <!-- Tools -->
-
-
-        <div class="skill-box">
-
-
-            <i class="fa-solid fa-toolbox skill-main-icon"></i>
-
-
-            <h4>
-                Tools & Platforms
-            </h4>
-
-
-            <div class="skill-icons">
-
-
-                <i class="fa-brands fa-github"></i>
-
-                <i class="fa-solid fa-code"></i>
-
-                <i class="fa-solid fa-book-open"></i>
-
-                <i class="fa-solid fa-cloud"></i>
-
-
-            </div>
-
-
-            <p>
-                GitHub • VS Code • Jupyter • Colab
-            </p>
-
-
+      </section>
+      <section id="experience">
+        <div class="sectionhead">
+          <span class="eyebrow">03 / Journey</span>
+          <h2>Experience</h2>
         </div>
-
-
-    </div>
-
-
-</section>
-<!-----------EXPERIENCE---------->
-<section class="experience" id="experience">
-<div class="floating-bg"></div>
-    <h2 class="experience-title">
-        MY <span>EXPERIENCE</span>
-    </h2>
-
-
-    <div class="experience-card">
-
-
-        <div class="experience-header">
-
-            <div>
-                <h3>R&D Intern</h3>
-                <h4>Alagata</h4>
-            </div>
-
-
-            <span>
-                2025
-            </span>
-
+        <article class="card timeline">
+          <span class="eyebrow">2025 · Internship</span>
+          <h3>R&amp;D Intern — ALGATA LLP</h3>
+          <p>Worked on AI/ML solutions, data preprocessing, model development and research-oriented projects. Explored generative AI, LLMs and Hugging Face Transformers.</p>
+          <div class="tags"><span>Generative AI</span><span>LLMs</span><span>Model development</span></div>
+          <a class="button secondary" href="https://www.linkedin.com/in/malavika-r-565261353/" rel="noopener noreferrer" target="_blank">LinkedIn profile ↗</a><a class="button secondary" href="assets/certificates/algata-internship.pdf">Internship certificate →</a>
+        </article>
+      </section>
+      <section id="education">
+        <div class="sectionhead">
+          <span class="eyebrow">04 / Learning</span>
+          <h2>Education</h2>
         </div>
-
-
-        <p>
-            Worked on AI & Machine Learning based solutions,
-            model development, data preprocessing and
-            research-oriented projects.
-        </p>
-
-
-        <div class="experience-buttons">
-
-            <a href="#" target="_blank">
-                LinkedIn
-            </a>
-
-
-            <a href="#" target="_blank">
-                Certificate
-            </a>
-
+        <div class="grid three">
+          <article class="card timeline">
+            <span class="eyebrow">2022–2027</span>
+            <h3>Integrated M.Sc. Computer Science (AI &amp; ML)</h3>
+            <p>Bharata Mata College, Thrikkakara<br/>Mahatma Gandhi University</p>
+          </article>
+          <article class="card timeline">
+            <span class="eyebrow">2020–2022</span>
+            <h3>Higher Secondary Education</h3>
+            <p>Government Higher Secondary School, Kuttamassery · Computer Science</p>
+          </article>
+          <article class="card timeline">
+            <span class="eyebrow">2020</span>
+            <h3>SSLC</h3>
+            <p>Government Higher Secondary School, Kuttamassery</p>
+          </article>
         </div>
-
-
-    </div>
-
-
-</section>
-<!------EDUCATION---------->
-<section class="education" id="education">
-<div class="floating-bg"></div>
-    <h2 class="section-title">Education</h2>
-
-    <div class="education-container">
-
-        <!-- MSc -->
-        <div class="education-card">
-
-            <div class="education-icon">
-                <i class="fas fa-user-graduate"></i>
-            </div>
-
-            <div class="education-content">
-
-                <h3>Integrated M.Sc. Computer Science (AI & ML)</h3>
-
-                <h4>Bharata Mata College, Thrikkakara</h4>
-
-                <p>Mahatma Gandhi University</p>
-
-                <span class="education-year">2022 – 2027</span>
-
-            </div>
-
+      </section>
+      <section id="projects">
+        <div class="sectionhead">
+          <span class="eyebrow">05 / Work</span>
+          <h2>Selected projects</h2>
         </div>
-
-        <!-- Higher Secondary -->
-        <div class="education-card">
-
-            <div class="education-icon">
-                <i class="fas fa-school"></i>
-            </div>
-
-            <div class="education-content">
-
-                <h3>Higher Secondary Education</h3>
-
-                <h4>Government Higher Secondary School, Kuttamassery</h4>
-
-                <p>Computer Science</p>
-
-                <span class="education-year">2020 – 2022</span>
-
-            </div>
-
+        <div class="grid two">
+          <article class="card">
+            <img alt="NanoTox dashboard" class="thumb" loading="lazy" src="assets/images/nanotox.webp"/>
+            <h3>Nanoparticle Toxicity Prediction</h3>
+            <p>Explainable toxicity prediction with an interactive research dashboard.</p>
+            <div class="tags"><span>R</span><span>XGBoost</span><span>SHAP</span></div>
+            <a class="button secondary" href="nanotox.html">Project details →</a>
+          </article>
+          <article class="card">
+            <img alt="CureWell doctors portal" class="thumb" loading="lazy" src="assets/images/curewell-doctors.webp"/>
+            <h3>CureWell Healthcare Application</h3>
+            <p>Healthcare portal with doctor discovery, appointment booking, community chat and exercise guides.</p>
+            <div class="tags"><span>Healthcare</span><span>React</span><span>Firebase</span></div>
+            <a class="button secondary" href="curewell.html">Project details →</a>
+          </article>
         </div>
-
-        <!-- SSLC -->
-        <div class="education-card">
-
-            <div class="education-icon">
-                <i class="fas fa-book-open"></i>
-            </div>
-
-            <div class="education-content">
-
-                <h3>SSLC</h3>
-
-                <h4>Government Higher Secondary School, Kuttamassery</h4>
-
-                <span class="education-year">2020</span>
-
-            </div>
-
+        <div class="actions"><a class="button secondary" href="projects.html">All projects →</a></div>
+      </section>
+      <section id="research">
+        <div class="sectionhead">
+          <span class="eyebrow">06 / Research</span>
+          <h2>Research papers</h2>
         </div>
-
-    </div>
-
-</section>
-
-<!-- ACHIEVEMENTS SECTION -->
-<section class="achievements" id="achievements">
-<div class="floating-bg"></div>
-
-    <h2 class="section-title">
-        Achievements & Certifications
-    </h2>
-
-
-    <div class="achievement-wrapper">
-
-
-        <button class="achievement-btn prev">
-            <i class="fa-solid fa-chevron-left"></i>
-        </button>
-
-
-
-        <div class="achievement-container">
-
-
-            <div class="achievement-card">
-
-
-                <div class="achievement-icon">
-                    🏆
-                </div>
-
-
-                <h3>
-                    Hugging Face Smol Course
-                </h3>
-
-
-                <h4>
-                    Hugging Face
-                </h4>
-
-
-                <p>
-                    Completed AI training focused on
-                    LLMs, Transformers and modern AI
-                    model development.
-                </p>
-
-
-                <a href="#" target="_blank">
-                    View Certificate
-                </a>
-
-
-            </div>
-
-
-
-
-
-            <div class="achievement-card">
-
-
-                <div class="achievement-icon">
-                    💼
-                </div>
-
-
-                <h3>
-                    R&D Internship
-                </h3>
-
-
-                <h4>
-                    Alagata
-                </h4>
-
-
-                <p>
-                    Worked on AI/ML solutions,
-                    model development and data
-                    preprocessing.
-                </p>
-
-
-                <a href="#" target="_blank">
-                    View Certificate
-                </a>
-
-
-            </div>
-
-
-
-
-
-            <div class="achievement-card">
-
-
-                <div class="achievement-icon">
-                    ♟️
-                </div>
-
-
-                <h3>
-                    Chess Achievement
-                </h3>
-
-
-                <h4>
-                    Chess Certification
-                </h4>
-
-
-                <p>
-                    Achievement demonstrating
-                    strategic thinking and
-                    problem-solving skills.
-                </p>
-
-
-                <a href="#" target="_blank">
-                    View Certificate
-                </a>
-
-
-            </div>
-
-
+        <div class="grid two">
+          <article class="card tint">
+            <span class="eyebrow">2026 · Academic project report</span>
+            <h3>Explainable Framework for Metal Oxide Nanoparticle Toxicity Prediction Using ML</h3>
+            <p>Evaluates feature configurations, class imbalance strategies and machine learning models on 494 observations. The selected XGBoost model is explained using SHAP.</p>
+            <a class="button secondary" href="nanotox.html">Research overview →</a>
+            <div class="actions"><a class="button primary" href="assets/research/nanotox-report.pdf" rel="noopener" target="_blank">View PDF ↗</a><a class="button secondary" download="" href="assets/research/nanotox-report.pdf">Download PDF ↓</a></div>
+          </article>
+          <article class="card">
+            <span class="eyebrow">Literature survey</span>
+            <h3>A Comprehensive Survey on Automatic Speech Recognition Using Machine Learning Techniques</h3>
+            <p>Malavika R · Alphonsa Sini P J</p>
+            <p>Reviews automatic speech recognition architecture, feature extraction, hybrid and end-to-end models, low-resource languages and advances in child speech recognition.</p>
+            <div class="tags"><span>ASR</span><span>NLP</span><span>HMM</span><span>DNN</span><span>Wav2Vec2</span></div>
+            <div class="actions"><a class="button primary" download="" href="assets/research/asr-survey.docx">Download paper (DOCX) ↓</a></div>
+          </article>
         </div>
-
-
-
-        <button class="achievement-btn next">
-            <i class="fa-solid fa-chevron-right"></i>
-        </button>
-
-
-    </div>
-
-
-</section>
-<!-----------CONTACT------------->
-<section class="contact" id="contact">
-<div class="floating-bg"></div>
-    <h2 class="section-title">Get in touch</h2>
-
-    <p class="contact-subtitle">
-        Let's connect and create something amazing together.
-    </p>
-
-
-    <div class="contact-container">
-
-
-        <!-- Left Side -->
-
-        <div class="contact-left">
-
-            <h3>Let's Talk</h3>
-
-            <p>
-                I'm always open to discussing AI/ML projects,
-                internship opportunities, and collaborations.
-            </p>
-
-
-            <div class="contact-item">
-
-                <i class="fas fa-envelope"></i>
-
-                <div>
-                    <h4>Email</h4>
-                    <a href="mailto:r.malavika2005@gmail.com">r.malavika2005@gmail.com</a>
-                </div>
-
-            </div>
-
-
-
-            <div class="contact-item">
-
-                <i class="fab fa-linkedin"></i>
-
-                <div>
-                    <h4>LinkedIn</h4>
-                    <a href="https://www.linkedin.com/in/malavika-r-565261353/">linkedin.com/in/malavika-r-565261353</a>
-                </div>
-
-            </div>
-
-
-
-            <div class="contact-item">
-
-                <i class="fab fa-github"></i>
-
-                <div>
-                    <h4>GitHub</h4>
-                    <a href="https://github.com/Malavika-30">github.com/Malavika-30</a>
-                </div>
-
-            </div>
-
-
+      </section>
+      <section id="achievements">
+        <div class="sectionhead">
+          <span class="eyebrow">07 / Milestones</span>
+          <h2>Achievements &amp; certifications</h2>
         </div>
-
-
-
-        <!-- Right Side Form -->
-
-        <form class="contact-form">
-
-
-            <input type="text" placeholder="Your Name">
-
-
-            <input type="email" placeholder="Your Email">
-
-
-            <textarea placeholder="Your Message"></textarea>
-
-
-            <button>
-                Send Message
-            </button>
-
-
-        </form>
-
-
-    </div>
-
-
-</section>
-<footer class="footer">
-    <p>© 2026 Malavika R. All Rights Reserved.</p>
-</footer>
-
-<script src="script.js"></script>
-
-<script>
-
-// Cursor glow
-
-const hero = document.querySelector(".hero");
-const glow = document.querySelector(".cursor-glow");
-
-
-hero.addEventListener("mousemove", (e) => {
-
-    const rect = hero.getBoundingClientRect();
-
-    glow.style.left = (e.clientX - rect.left) + "px";
-    glow.style.top = (e.clientY - rect.top) + "px";
-
-});
-
-
-hero.addEventListener("mouseleave", () => {
-
-    glow.style.opacity = "0";
-
-});
-
-
-hero.addEventListener("mouseenter", () => {
-
-    glow.style.opacity = "1";
-
-});
-
-
-
-
-// Achievement Slider
-
-const slider = document.querySelector(".achievement-container");
-
-const next = document.querySelector(".next");
-
-const prev = document.querySelector(".prev");
-
-
-
-if(slider && next && prev){
-
-
-    next.onclick = () => {
-
-        slider.scrollLeft += 350;
-
-    };
-
-
-    prev.onclick = () => {
-
-        slider.scrollLeft -= 350;
-
-    };
-
-
-}
-
-
-</script>
-<script>
-
-
-// ===============================
-// SCROLL REVEAL ANIMATION
-// ===============================
-
-
-ScrollReveal({
-
-    distance:'60px',
-    duration:1200,
-    delay:200,
-    reset:false
-
-});
-
-
-
-ScrollReveal().reveal(
-'.section-title',
-{
-    origin:'top'
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.skill-box',
-{
-    origin:'bottom',
-    interval:150
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.experience-card',
-{
-    origin:'left'
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.education-card',
-{
-    origin:'right',
-    interval:200
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.achievement-card',
-{
-    origin:'bottom',
-    interval:200
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.contact-left,.contact-form',
-{
-    origin:'bottom',
-    interval:200
-}
-);
-
-
-
-ScrollReveal().reveal(
-'.project-card',
-{
-    origin:'bottom',
-    interval:200
-}
-);
-
-
-
-</script>
-</body>
+        <div class="grid three">
+          <article class="card">
+            <div class="achievementicon"><i aria-hidden="true" class="fa-solid fa-award"></i></div>
+            <h3>Hugging Face Smol Course</h3>
+            <p>Supervised fine-tuning — LLM Post Training Unit 1, May 2026.</p>
+            <a class="button secondary" href="assets/certificates/smol-course.webp">View certificate →</a>
+          </article>
+          <article class="card">
+            <div class="achievementicon"><i aria-hidden="true" class="fa-solid fa-briefcase"></i></div>
+            <h3>R&amp;D Internship</h3>
+            <p>AI/ML research and development experience.</p>
+            <a class="button secondary" href="assets/certificates/algata-internship.pdf">View certificate →</a>
+          </article>
+          <article class="card">
+            <div class="achievementicon"><i aria-hidden="true" class="fa-solid fa-chess"></i></div>
+            <h3>University Chess Achievements</h3>
+            <p>MG University women’s team selection, championship and runner-up achievements.</p>
+            <a class="button secondary" href="chess.html">View achievements →</a>
+          </article>
+        </div>
+      </section>
+      <section class="contact card" id="contact">
+        <div>
+          <span class="eyebrow">08 / Connect</span>
+          <h2>Let's build something meaningful.</h2>
+          <p>Interested in AI/ML opportunities, research and collaborations.</p>
+          <div class="social"><a aria-label="GitHub" href="https://github.com/Malavika-30"><i class="fa-brands fa-github"></i></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/malavika-r-565261353/"><i class="fa-brands fa-linkedin-in"></i></a><a aria-label="Email" href="mailto:r.malavika2005@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i></a></div>
+        </div>
+        <div>
+          <a class="button light" href="mailto:r.malavika2005@gmail.com">Email me ↗</a>
+          <p class="email">r.malavika2005@gmail.com</p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© 2026 Malavika R</span>
+      <div class="social"><a aria-label="GitHub" href="https://github.com/Malavika-30"><i class="fa-brands fa-github"></i></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/malavika-r-565261353/"><i class="fa-brands fa-linkedin-in"></i></a><a aria-label="Email" href="mailto:r.malavika2005@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i></a></div>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
 </html>

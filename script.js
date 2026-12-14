@@ -1,137 +1,47 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
-
-
-// ===============================
-// 3D CARD TILT EFFECT
-// ===============================
-
-
-const cards=document.querySelectorAll(
-".skill-box,.experience-card,.education-content,.achievement-card,.project-card"
-);
-
-
-
-cards.forEach(card=>{
-
-
-card.addEventListener("mousemove",(e)=>{
-
-
-const rect=card.getBoundingClientRect();
-
-
-const x=e.clientX-rect.left;
-
-const y=e.clientY-rect.top;
-
-
-const centerX=rect.width/2;
-
-const centerY=rect.height/2;
-
-
-const rotateX=
-((y-centerY)/centerY)*10;
-
-
-const rotateY=
-((x-centerX)/centerX)*10;
-
-
-
-card.style.transform=
-`
-perspective(900px)
-rotateX(${-rotateX}deg)
-rotateY(${rotateY}deg)
-translateY(-10px)
-`;
-
-
-
-});
-
-
-
-card.addEventListener("mouseleave",()=>{
-
-
-card.style.transform=
-`
-perspective(900px)
-rotateX(0)
-rotateY(0)
-translateY(0)
-`;
-
-
-});
-
-
-});
-const projectSlider =
-document.querySelector(".project-container");
-
-
-document.querySelector(".next-project")
-.onclick=()=>{
-
-projectSlider.scrollLeft +=420;
-
+'use strict';
+const menu = document.querySelector('.menu'), nav = document.querySelector('.navlinks');
+function closeMenu() { nav?.classList.remove('open'); menu?.setAttribute('aria-expanded', 'false'); menu?.setAttribute('aria-label', 'Open menu'); }
+menu?.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); });
+nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') {
+    closeMenu();
+} });
+const sections = [...document.querySelectorAll('main section[id]')];
+const links = [...document.querySelectorAll('.navlinks a[href^="#"]')];
+function active() { let id = sections[0]?.id; for (const s of sections) {
+    if (s.getBoundingClientRect().top <= 130)
+        id = s.id;
+} links.forEach(a => { const yes = a.hash === '#' + id; a.classList.toggle('active', yes); if (yes)
+    a.setAttribute('aria-current', 'location');
+else
+    a.removeAttribute('aria-current'); }); }
+if (sections.length) {
+    window.addEventListener('scroll', active, { passive: true });
+    active();
 }
-
-
-
-document.querySelector(".prev-project")
-.onclick=()=>{
-
-projectSlider.scrollLeft -=420;
-
+// Lightweight progressive enhancements; content stays visible without JavaScript.
+const header = document.querySelector('header');
+function updateHeader() { header?.classList.toggle('scrolled', window.scrollY > 12); }
+window.addEventListener('scroll', updateHeader, { passive: true });
+updateHeader();
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (!reduced.matches && 'IntersectionObserver' in window) {
+    const counters = document.querySelector('.counts');
+    if (counters) {
+        const observer = new IntersectionObserver(entries => { if (!entries.some(e => e.isIntersecting))
+            return; observer.disconnect(); counters.querySelectorAll('strong').forEach(el => { const original = el.textContent.trim(), target = Number(original); if (!Number.isFinite(target))
+            return; const start = performance.now(); function tick(now) { if (reduced.matches) {
+            el.textContent = original;
+            return;
+        } const t = Math.min((now - start) / 650, 1); el.textContent = String(Math.round(target * (1 - Math.pow(1 - t, 3)))).padStart(original.length, '0'); if (t < 1)
+            requestAnimationFrame(tick);
+        else
+            el.textContent = original; } requestAnimationFrame(tick); }); }, { threshold: .35 });
+        observer.observe(counters);
+    }
+    const reveal = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) {
+        e.target.classList.add('reveal-in');
+        reveal.unobserve(e.target);
+    } }), { threshold: .12 });
+    document.querySelectorAll('main section:not(.hero),main .featured').forEach(el => reveal.observe(el));
 }
-const projectCards=document.querySelectorAll(".project-card");
-
-
-projectCards.forEach(card=>{
-
-
-card.addEventListener("mousemove",(e)=>{
-
-
-let rect=card.getBoundingClientRect();
-
-
-let x=e.clientX-rect.left;
-
-let y=e.clientY-rect.top;
-
-
-let rotateY=(x-rect.width/2)/20;
-
-let rotateX=-(y-rect.height/2)/20;
-
-
-card.style.transform=
-`
-perspective(1000px)
-rotateX(${rotateX}deg)
-rotateY(${rotateY}deg)
-translateY(-10px)
-`;
-
-});
-
-
-card.addEventListener("mouseleave",()=>{
-
-card.style.transform="";
-
-});
-
-
-});

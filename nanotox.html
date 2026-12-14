@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Malavika R — AI and machine learning portfolio, projects and explainable nanoparticle toxicity research." name="description"/>
+    <meta content="NanoTox | Malavika R" property="og:title"/>
+    <meta content="AI, machine learning and explainable research portfolio." property="og:description"/>
+    <title>NanoTox | Malavika R</title>
+    <link href="assets/images/mr-monogram.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script defer="" src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav aria-label="Main navigation" class="nav wrap">
+        <a aria-label="Malavika home" class="brand" href="index.html"><img alt="" height="46" src="assets/images/mr-monogram.svg" width="46"/></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Open menu" class="menu">☰</button>
+        <div class="navlinks" id="navlinks"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#projects">Projects</a><a href="index.html#research">Research</a><a href="index.html#achievements">Achievements</a><a href="index.html#contact">Contact</a><a class="button primary navresume" download="" href="assets/Malavika.R%20resume.pdf">Resume ↓</a></div>
+      </nav>
+    </header>
+    <main class="wrap" id="main">
+      <section class="detailhero">
+        <a href="projects.html">← All projects</a><span class="eyebrow">Featured research · Explainable AI</span>
+        <h1>An Explainable Machine Learning Framework for Nanoparticle Toxicity Prediction</h1>
+        <p>Predicting metal oxide nanoparticle toxicity using machine learning and explaining model decisions with SHAP.</p>
+        <div class="tags"><span>R</span><span>XGBoost</span><span>SHAP</span><span>R Shiny</span></div>
+        <div class="actions"><a class="button primary" href="https://malavika-123.shinyapps.io/nanotox-ai-dashboard/" rel="noopener noreferrer" target="_blank">Live dashboard ↗</a><a class="button secondary" href="https://github.com/Malavika-30/-nanoparticle-toxicity-prediction" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div>
+      </section>
+      <div class="card">
+        <div class="metrics">
+          <div><strong>97.99%</strong><small>Test accuracy</small></div>
+          <div><strong>100%</strong><small>Sensitivity</small></div>
+          <div><strong>97.74%</strong><small>Specificity</small></div>
+        </div>
+        <p>Reported held-out test results for the selected A3 XGBoost model without ADASYN. F1-score: 91.43%.</p>
+      </div>
+      <section>
+        <div class="sectionhead">
+          <span class="eyebrow">01 / Context</span>
+          <h2>Problem &amp; dataset</h2>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>Why this research?</h3>
+            <p>Laboratory toxicity testing can be time-consuming and resource-intensive. Computational models can support screening and prioritization, not replace experimental validation.</p>
+          </article>
+          <article class="card">
+            <h3>494 observations</h3>
+            <p>Metal oxide nanoparticle cytotoxicity dataset: 443 non-toxic and 51 toxic observations.</p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <div class="sectionhead">
+          <span class="eyebrow">02 / Approach</span>
+          <h2>Methodology</h2>
+        </div>
+        <div class="card">
+          <ol class="steps">
+            <li>Reproduce the selected base paper methodology.</li>
+            <li>Evaluate feature configurations and reduce leakage risk by excluding viability from predictors.</li>
+            <li>Compare class imbalance approaches, applying resampling to training data only.</li>
+            <li>Compare RBF-SVM, KNN, Random Forest and XGBoost.</li>
+            <li>Select A3 XGBoost without ADASYN and explain predictions using SHAP.</li>
+          </ol>
+          <p>Base paper: <a href="https://doi.org/10.1007/s00500-024-09774-0">DOI 10.1007/s00500-024-09774-0 ↗</a></p>
+        </div>
+      </section>
+      <section>
+        <div class="sectionhead">
+          <span class="eyebrow">03 / Demonstration</span>
+          <h2>Dashboard &amp; explainability</h2>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <a href="assets/images/nanotox.webp"><img alt="NanoTox prediction dashboard" class="thumb" src="assets/images/nanotox.webp"/></a>
+            <h3>Toxicity prediction</h3>
+            <p>Interactive input form and model prediction.</p>
+          </article>
+          <article class="card">
+            <a href="assets/images/shap.webp"><img alt="SHAP dashboard showing feature impact" class="thumb" src="assets/images/shap.webp"/></a>
+            <h3>SHAP analysis</h3>
+            <p>Global feature importance and beeswarm visualization.</p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <div class="sectionhead">
+          <span class="eyebrow">04 / Manuscript</span>
+          <h2>Research paper</h2>
+        </div>
+        <article class="card">
+          <p>Research manuscript completed. Publication status is not asserted.</p>
+        </article>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© 2026 Malavika R</span>
+      <div class="social"><a aria-label="GitHub" href="https://github.com/Malavika-30"><i class="fa-brands fa-github"></i></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/malavika-r-565261353/"><i class="fa-brands fa-linkedin-in"></i></a><a aria-label="Email" href="mailto:r.malavika2005@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i></a></div>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
